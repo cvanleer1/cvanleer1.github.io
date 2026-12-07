@@ -5,31 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="script.js" defer></script>
     <link href="style.css" rel="stylesheet"> 
-    <title>Cole VanLeer</title>
 </head>
 <body>
-    <ul>
-        <li data-tab-targets="#projects">Projects</li>
-        <li data-tab-targets="#about">About Me</li>
-        <li data-tab-targets="#contact">Contact</li>
-    </ul>
+    <header class="tab-bar">
+        <a href="/">
+            <h1>Cole VanLeer</h1>
+        </a>
+        <nav aria-label="Navigation tabs">
+            <ul class="tabs">
+                <li data-tab-target="#projects" class="active tab">Projects</li>
+                <li data-tab-target="#about" class="tab">About Me</li>
+                <li data-tab-target="#contact" class="tab">Contact</li>
+            </ul>
+        </nav>
+    </header>
     <div class="tab-content">
-    <div id="projects" class="active" data-tab-content>
-        <h1>Projects</h1>
-        <ol>
-            <h2>BeeHexed</h2>
-            <h2>Dungeon Cat</h2>
-            <h2>Lost in Shadows</h2>
-        </ol>
-    </div>
-    <div id="about" data-tab-content>
-        <h1>About</h1>
-        <p>Hi, it's me.</p>
-    </div>
-    <div id="contact" data-tab-content>
-        <h1>Contact</h1>
-        <p>I accept fax, telegram, or horseback messenger</p>
-    </div>
+        <div id="projects" class="active" tab-content>
+            <h1>Projects</h1>
+            <ol>
+                <h2>BeeHexed</h2>
+                <h2>Dungeon Cat</h2>
+                <h2>Fox Trail</h2>
+                <h2>Muddled Mixtures</h2>
+                <h2>Casey's House</h2>
+                <h2>Lost in Shadows</h2>
+            </ol>
+        </div>
+        <div id="about" tab-content>
+            <h1>About</h1>
+            <p>Hi, it's me.</p>
+        </div>
+        <div id="contact" tab-content> 
+            <h1>Contact</h1>
+            <p>I accept fax, telegram, or horseback messenger</p>
+        </div>
     </div>
 </body>
 </html>
