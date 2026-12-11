@@ -77,6 +77,12 @@ li {
     justify-content: center;
 }
 
+.carousel-button.hidden {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+}
+
 .carousel-button:hover {
     background-color: #103f54;
 }
