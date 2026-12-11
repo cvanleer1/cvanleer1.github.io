@@ -12,24 +12,40 @@
             <h1>Cole VanLeer</h1>
         </a>
         <nav aria-label="Navigation tabs">
-            <ul class="tabs">
+            <ol class="tabs">
                 <li data-tab-target="#projects" class="active tab">Projects</li>
                 <li data-tab-target="#about" class="tab">About Me</li>
                 <li data-tab-target="#contact" class="tab">Contact</li>
-            </ul>
+            </ol>
         </nav>
     </header>
     <div class="tab-content">
         <div id="projects" class="active" tab-content>
             <h1>Projects</h1>
-            <ol>
-                <h2>BeeHexed</h2>
-                <h2>Dungeon Cat</h2>
-                <h2>Fox Trail</h2>
-                <h2>Muddled Mixtures</h2>
-                <h2>Casey's House</h2>
-                <h2>Lost in Shadows</h2>
-            </ol>
+            <div class="carousel">
+                <button type="button" class="carousel-button prev" aria-label="Previous"><</button>
+                <ul class="slides">
+                    <li class="slide" data-itemName="beehexed">
+                        <h2>BeeHexed</h2>
+                    </li>
+                    <li class="slide" data-itemName="dungeon cat">
+                        <h2>Dungeon Cat</h2>
+                    </li>
+                    <li class="slide" data-itemName="fox trail">
+                        <h2>Fox Trail</h2>
+                    </li>
+                    <li class="slide" data-itemName="muddled mixtures">
+                        <h2>Muddled Mixtures</h2>
+                    </li>
+                    <li class="slide" data-itemName="casey's house">
+                        <h2>Casey's House</h2>
+                    </li>
+                    <li class="slide" data-itemName="lost in shadows">
+                        <h2>Lost in Shadows</h2>
+                    </li>
+                </ul>
+                <button type="button" class="carousel-button next" aria-label="Next">></button>
+            </div>
         </div>
         <div id="about" tab-content>
             <h1>About</h1>
